@@ -1,0 +1,49 @@
+# ==========================================
+# STM32 / STM32CubeIDE / Embedded Build Outputs
+# ==========================================
+Debug/
+Release/
+build/
+
+# Compiled Binary & Object files
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.su
+*.cyclo
+*.lst
+
+# ==========================================
+# EWARM / IAR Workbench
+# ==========================================
+EWARM/*.dep
+EWARM/settings/
+EWARM/*/Exe/
+EWARM/*/Obj/
+EWARM/*/List/
+
+# ==========================================
+# STM32CubeIDE / Eclipse Workspace & Launch Configs
+# ==========================================
+.settings/
+*.launch
+.clproject
+
+# ==========================================
+# VS Code / Toolchain Generated Files
+# ==========================================
+.vscode/compile_commands.json
+.vscode/.browse.*
+.agents/
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
